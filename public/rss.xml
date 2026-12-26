@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title><![CDATA[Updates Feed]]></title>
-    <link>https://example.com/</link>
-    <atom:link href="https://example.com/rss.xml" rel="self" type="application/rss+xml" />
+    <title><![CDATA[YonoGameNext Updates]]></title>
+    <link>https://my.yonogamenext.com/</link>
+    <atom:link href="https://my.yonogamenext.com/rss.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Latest applications and news updates]]></description>
-    <lastBuildDate>Tue, 01 Sep 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:29:40 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Fuck you Nuramin 🖕🖕🖕]]></title>
+      <link>https://my.yonogamenext.com/app/fuck-you-nuramin</link>
+      <guid isPermaLink="true">https://my.yonogamenext.com/app/fuck-you-nuramin</guid>
+      <category><![CDATA[General]]></category>
+      <description><![CDATA[]]></description>
+      <pubDate>Sat, 26 Dec 2026 07:29:40 GMT</pubDate>
+    </item>
   </channel>
 </rss>
