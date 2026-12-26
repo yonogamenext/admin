@@ -5,12 +5,44 @@
     <link>https://my.yonogamenext.com/</link>
     <atom:link href="https://my.yonogamenext.com/rss.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Latest applications and news updates]]></description>
-    <lastBuildDate>Sat, 26 Dec 2026 18:18:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:24:23 GMT</lastBuildDate>
     <image>
       <url>https://res.cloudinary.com/rfzlezsq/image/upload/f_png,q_auto:best,w_144,h_144,c_pad,b_transparent/v1798281212/ee9nxlf4rlp5dystvred.png</url>
       <title><![CDATA[YonoGameNext Updates]]></title>
       <link>https://my.yonogamenext.com/</link>
     </image>
+    <item>
+      <title><![CDATA[JAIHO RUMMY]]></title>
+      <link>https://my.yonogamenext.com/app/jaiho-rummy</link>
+      <guid isPermaLink="true">https://my.yonogamenext.com/app/jaiho-rummy</guid>
+      <category><![CDATA[Yono Card]]></category>
+      <description><![CDATA[Independent overview of Jaiho Rummy v1.8.4 on Yono Game Next: 13-card Indian Rummy rules, Points and Pool modes, virtual chips, and safety checks.]]></description>
+      <pubDate>Sat, 26 Dec 2026 18:24:23 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[SLOTS WINNR]]></title>
+      <link>https://my.yonogamenext.com/app/slots-winnr</link>
+      <guid isPermaLink="true">https://my.yonogamenext.com/app/slots-winnr</guid>
+      <category><![CDATA[Yono Card, Yono Slots]]></category>
+      <description><![CDATA[Independent guide to Slots Winner v1.0.2 on Yono Game Next: classic reel rules, symbol tiers, virtual coin economy, specs, and safety checks.]]></description>
+      <pubDate>Sat, 26 Dec 2026 18:24:09 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[SPIN WINNER]]></title>
+      <link>https://my.yonogamenext.com/app/spin-winner</link>
+      <guid isPermaLink="true">https://my.yonogamenext.com/app/spin-winner</guid>
+      <category><![CDATA[Yono Card]]></category>
+      <description><![CDATA[Explore Spin Winner v2.4.1 on Yono Game Next: dual-ring wheel mechanics, 3-round tournament brackets, offline play, virtual tokens, and safety checks.]]></description>
+      <pubDate>Sat, 26 Dec 2026 18:23:56 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[SPIN 101]]></title>
+      <link>https://my.yonogamenext.com/app/spin-101</link>
+      <guid isPermaLink="true">https://my.yonogamenext.com/app/spin-101</guid>
+      <category><![CDATA[Yono Slots]]></category>
+      <description><![CDATA[Independent overview of Spin 101 v1.0.2 on Yono Game Next: lucky-wheel gameplay, virtual coins, daily tasks, Android 7.0+ specs, and safety checks.]]></description>
+      <pubDate>Sat, 26 Dec 2026 18:23:11 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[EVERY 777]]></title>
       <link>https://my.yonogamenext.com/app/every-777</link>
@@ -18,38 +50,6 @@
       <category><![CDATA[Yono Card, Yono Slots]]></category>
       <description><![CDATA[Independent look at Ever 777 v3.2.0 on Yono Game Next: five-reel triple-seven rules, v3.2.0 updates, virtual coins, and Android safety checks.]]></description>
       <pubDate>Sat, 26 Dec 2026 18:18:48 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[JAIHO RUMMY]]></title>
-      <link>https://my.yonogamenext.com/app/jaiho-rummy</link>
-      <guid isPermaLink="true">https://my.yonogamenext.com/app/jaiho-rummy</guid>
-      <category><![CDATA[All Yono, Yono Card]]></category>
-      <description><![CDATA[Independent overview of Jaiho Rummy v1.8.4 on Yono Game Next: 13-card Indian Rummy rules, Points and Pool modes, virtual chips, and safety checks.]]></description>
-      <pubDate>Sat, 26 Dec 2026 18:05:31 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SPIN 101]]></title>
-      <link>https://my.yonogamenext.com/app/spin-101</link>
-      <guid isPermaLink="true">https://my.yonogamenext.com/app/spin-101</guid>
-      <category><![CDATA[All Yono, Yono Slots]]></category>
-      <description><![CDATA[Independent overview of Spin 101 v1.0.2 on Yono Game Next: lucky-wheel gameplay, virtual coins, daily tasks, Android 7.0+ specs, and safety checks.]]></description>
-      <pubDate>Sat, 26 Dec 2026 17:56:20 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SLOTS WINNR]]></title>
-      <link>https://my.yonogamenext.com/app/slots-winnr</link>
-      <guid isPermaLink="true">https://my.yonogamenext.com/app/slots-winnr</guid>
-      <category><![CDATA[All Yono, Yono Card, Yono Slots]]></category>
-      <description><![CDATA[Independent guide to Slots Winner v1.0.2 on Yono Game Next: classic reel rules, symbol tiers, virtual coin economy, specs, and safety checks.]]></description>
-      <pubDate>Sat, 26 Dec 2026 17:53:31 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SPIN WINNER]]></title>
-      <link>https://my.yonogamenext.com/app/spin-winner</link>
-      <guid isPermaLink="true">https://my.yonogamenext.com/app/spin-winner</guid>
-      <category><![CDATA[All Yono, Yono Card]]></category>
-      <description><![CDATA[Explore Spin Winner v2.4.1 on Yono Game Next: dual-ring wheel mechanics, 3-round tournament brackets, offline play, virtual tokens, and safety checks.]]></description>
-      <pubDate>Sat, 26 Dec 2026 17:44:18 GMT</pubDate>
     </item>
   </channel>
 </rss>
