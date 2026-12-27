@@ -25,10 +25,10 @@ export function decryptLinks(ciphertext: string, secretKey?: string): Record<str
 }
 
 export function generateSecureVaultFile(c: string, ts?: string): string {
-  const defTs = "v2.vJNuVXDEx1bB3298.SQG9XF5FEP_IBzvj7mc1hv3Zq5ILvDOPJ5OeOwGhwt8doAQKVFYsRzZpekdhh82ZdASH";
+  const defTs = "v2.uD9jQP-dj-T8gSJZ.gXoPlwZVJZSrbcX-umGDuOjWs65qFr_n_k9m69koP8lY9gXXyQgosO9P1VzZliOX36aA";
   return `export { getEnvSecretKeys, getAesSecret, encryptData, decryptData, safeEncrypt, safeDecrypt } from './cryptoUtils';\nexport const ENCRYPTED_LINKS = ${JSON.stringify(String(c || '').trim())};\nexport const ENCRYPTED_VAULT = ENCRYPTED_LINKS;\nexport const ENCRYPTED_TURNSTILE_SECRET = ${JSON.stringify(String(ts || defTs).trim())};\n`;
 }
 
-export const ENCRYPTED_LINKS = "v2.ZWtWod-RCryBfi7h.1-AcdKJHLy084gfByPMUP9hJ";
+export const ENCRYPTED_LINKS = "v2.dxYyUIONi7NYlhai.pPuIWdKkbvLxCABcqm08Jp-V";
 export const ENCRYPTED_VAULT = ENCRYPTED_LINKS;
-export const ENCRYPTED_TURNSTILE_SECRET = "v2.vJNuVXDEx1bB3298.SQG9XF5FEP_IBzvj7mc1hv3Zq5ILvDOPJ5OeOwGhwt8doAQKVFYsRzZpekdhh82ZdASH";
+export const ENCRYPTED_TURNSTILE_SECRET = "v2.uD9jQP-dj-T8gSJZ.gXoPlwZVJZSrbcX-umGDuOjWs65qFr_n_k9m69koP8lY9gXXyQgosO9P1VzZliOX36aA";
