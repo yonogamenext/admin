@@ -5,12 +5,36 @@
     <link>https://my.yonogamenext.com/</link>
     <atom:link href="https://my.yonogamenext.com/rss.xml" rel="self" type="application/rss+xml" />
     <description><![CDATA[Latest applications and news updates]]></description>
-    <lastBuildDate>Fri, 01 Jan 2027 05:21:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:44:23 GMT</lastBuildDate>
     <image>
       <url>https://res.cloudinary.com/rfzlezsq/image/upload/f_png,q_auto:best,w_144,h_144,c_pad,b_transparent/v1798281212/ee9nxlf4rlp5dystvred.png</url>
       <title><![CDATA[YonoGameNext Updates]]></title>
       <link>https://my.yonogamenext.com/</link>
     </image>
+    <item>
+      <title><![CDATA[Spin Winner 2.4.1 Update Adds Reduced-Flash Setting and Fixes]]></title>
+      <link>https://my.yonogamenext.com/news/spin-winner-2-4-1-update-adds-reduced-flash-setting-and-fixes</link>
+      <guid isPermaLink="true">https://my.yonogamenext.com/news/spin-winner-2-4-1-update-adds-reduced-flash-setting-and-fixes</guid>
+      <category><![CDATA[General]]></category>
+      <description><![CDATA[Spin Winner version 2.4.1 update adds a reduced-flash toggle, smoother wheel slowing on 60Hz phones and a semifinal progress fix in a 38.4 MB build]]></description>
+      <pubDate>Sat, 02 Jan 2027 04:44:23 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Slots Winner 1.0.2 Reels: What the Four Symbol Groups Do]]></title>
+      <link>https://my.yonogamenext.com/news/slots-winner-1-0-2-reels-what-the-four-symbol-groups-do</link>
+      <guid isPermaLink="true">https://my.yonogamenext.com/news/slots-winner-1-0-2-reels-what-the-four-symbol-groups-do</guid>
+      <category><![CDATA[General]]></category>
+      <description><![CDATA[Slots Winner 1.0.2 symbols explained: base icons, premium tiles, wild frames and scatters, plus paylines, controls and an Android 6.0 minimum requirement]]></description>
+      <pubDate>Sat, 02 Jan 2027 04:37:30 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Spin 101 Version 1.0.2: How the Lucky Wheel Rounds Work]]></title>
+      <link>https://my.yonogamenext.com/news/spin-101-version-1-0-2-how-the-lucky-wheel-rounds-work</link>
+      <guid isPermaLink="true">https://my.yonogamenext.com/news/spin-101-version-1-0-2-how-the-lucky-wheel-rounds-work</guid>
+      <category><![CDATA[General]]></category>
+      <description><![CDATA[Spin 101 version 1.0.2 explained: how the Lucky Wheel, Mystery Gifts and Daily Challenges work, plus Android 7.0 support and a 26.2 MB package size]]></description>
+      <pubDate>Sat, 02 Jan 2027 04:32:33 GMT</pubDate>
+    </item>
     <item>
       <title><![CDATA[Spin Dost Circle Board Keeps Weekly Scores Among Friends]]></title>
       <link>https://my.yonogamenext.com/news/spin-dost-circle-board-keeps-weekly-scores-among-friends</link>
@@ -386,30 +410,6 @@
       <category><![CDATA[Yono Card]]></category>
       <description><![CDATA[Independent overview of Jaiho Rummy v1.8.4 on Yono Game Next: 13-card Indian Rummy rules, Points and Pool modes, virtual chips, and safety checks.]]></description>
       <pubDate>Sun, 27 Dec 2026 11:57:12 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SLOTS WINNR]]></title>
-      <link>https://my.yonogamenext.com/app/slots-winnr</link>
-      <guid isPermaLink="true">https://my.yonogamenext.com/app/slots-winnr</guid>
-      <category><![CDATA[Yono Card, Yono Slots]]></category>
-      <description><![CDATA[Independent guide to Slots Winner v1.0.2 on Yono Game Next: classic reel rules, symbol tiers, virtual coin economy, specs, and safety checks.]]></description>
-      <pubDate>Sun, 27 Dec 2026 11:50:14 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SPIN WINNER]]></title>
-      <link>https://my.yonogamenext.com/app/spin-winner</link>
-      <guid isPermaLink="true">https://my.yonogamenext.com/app/spin-winner</guid>
-      <category><![CDATA[Yono Card]]></category>
-      <description><![CDATA[Explore Spin Winner v2.4.1 on Yono Game Next: dual-ring wheel mechanics, 3-round tournament brackets, offline play, virtual tokens, and safety checks.]]></description>
-      <pubDate>Sun, 27 Dec 2026 11:27:31 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[SPIN 101]]></title>
-      <link>https://my.yonogamenext.com/app/spin-101</link>
-      <guid isPermaLink="true">https://my.yonogamenext.com/app/spin-101</guid>
-      <category><![CDATA[Yono Slots]]></category>
-      <description><![CDATA[Independent overview of Spin 101 v1.0.2 on Yono Game Next: lucky-wheel gameplay, virtual coins, daily tasks, Android 7.0+ specs, and safety checks.]]></description>
-      <pubDate>Sun, 27 Dec 2026 11:22:26 GMT</pubDate>
     </item>
   </channel>
 </rss>
